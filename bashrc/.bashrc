@@ -1,3 +1,14 @@
+#
+# ~/.bashrc
+#
+
+# If not running interactively, don't do anything
+[[ $- != *i* ]] && return
+
+alias ls='ls --color=auto'
+alias grep='grep --color=auto'
+PS1='[\u@\h \W]\$ '
+#
 # ~/.bashrc: executed by bash(1) for non-login shells.
 # see /usr/share/doc/bash/examples/startup-files (in the package bash-doc)
 # for examples
@@ -191,3 +202,15 @@ kitty-fallback-theme() {
 	kitty @ set-colors --all --configured ~/.config/kitty/current-theme.conf
 	kitty @ load-config
 }
+
+
+eval "$(tty-color-tool rc-bash)"
+export EDITOR="vim"
+
+alias t='tmux'
+
+if [[ "$TERM" == "linux" || "$TERM" == "tmux-256color" ]]; then
+	ttyscheme GruberDarker
+	alias ff="fastfetch --config ~/.config/fastfetch/config-tty.jsonc"
+	clear
+fi
