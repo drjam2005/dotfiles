@@ -117,34 +117,40 @@ set signcolumn=no
 set autochdir
 " set noautochdir
 
-set termguicolors
-" set t_Co=256
-" colorscheme gruvbox-material
-" colorscheme base16-atelier-plateau
-" colorscheme base16-black-metal-gorgoroth
-" colorscheme base16-classic-dark
-" colorscheme alduin
-colorscheme GruberDarker
-" colorscheme ashen
-" colorscheme base16-atelier-plateau
-" colorscheme desert
-" colorscheme gruvbox-material
+function! s:ApplyGruberHighlights() abort
+    highlight Normal guibg=NONE ctermbg=NONE
+    " highlight NormalNC guibg=NONE ctermbg=NONE
+    hi StatusLine   gui=NONE guifg=#d0d0d0 guibg=#1c1c1c
+    hi StatusLineNC gui=NONE guifg=#707070 guibg=#121212
+    hi netrwMarkFile guibg=#ffd700 guifg=#000000 ctermbg=Yellow ctermfg=Black gui=bold cterm=bold
+    " hi Macro guifg=#777777
+    hi PreProc guifg=#777777
+    hi LineNr ctermbg=NONE ctermfg=gray guibg=NONE guifg=#808080
+    hi VertSplit cterm=NONE term=NONE ctermbg=NONE guibg=NONE guifg=#676767
+    hi EndOfBuffer ctermbg=NONE guibg=NONE
+    hi Function guifg=#dddddd ctermfg=15
+    hi LspErrorHighlight   gui=underline cterm=underline guifg=#bb6c6b guibg=NONE
+    hi LspWarningHighlight gui=underline cterm=underline guifg=#BBBE7B guibg=NONE
+    " hi cppSTLvariable guifg=#ffffff
+endfunction
 
-highlight Normal guibg=NONE ctermbg=NONE
-" highlight NormalNC guibg=NONE ctermbg=NONE
-hi StatusLine   gui=NONE guifg=#d0d0d0 guibg=#1c1c1c
-hi StatusLineNC gui=NONE guifg=#707070 guibg=#121212
-hi netrwMarkFile guibg=#ffd700 guifg=#000000 ctermbg=Yellow ctermfg=Black gui=bold cterm=bold
-" hi Macro guifg=#777777
-hi PreProc guifg=#777777
-hi Include guifg=#777777
-hi LineNr ctermbg=NONE ctermfg=gray guibg=NONE guifg=#808080
-hi VertSplit cterm=NONE term=NONE ctermbg=NONE guibg=NONE guifg=#676767
-hi EndOfBuffer ctermbg=NONE guibg=NONE 
-hi Function guifg=#dddddd
-hi LspErrorHighlight   gui=underline cterm=underline guifg=#bb6c6b guibg=NONE
-hi LspWarningHighlight gui=underline cterm=underline guifg=#BBBE7B guibg=NONE
-" hi cppSTLvariable guifg=#ffffff
+augroup GruberHighlights
+    autocmd!
+    autocmd ColorScheme GruberDarker,GruberDarkerTTY call <SID>ApplyGruberHighlights()
+augroup END
+
+if $TERM ==# 'linux'
+    set notermguicolors
+    " Set the palette size before vim-sensible can change it and reload the theme.
+    set t_Co=16
+    colorscheme GruberDarkerTTY
+elseif exists('$KITTY_WINDOW_ID')
+    set termguicolors
+    colorscheme GruberDarker
+else
+    set notermguicolors
+    colorscheme GruberDarkerTTY
+endif
 
 let mapleader = " "
 nnoremap <leader>ld :LspToggle<CR>
@@ -157,8 +163,6 @@ let g:instant_markdown_allow_external_content = 1
 let g:instant_markdown_logfile = '/tmp/instant_markdown.log'
 let g:instant_markdown_autoscroll = 1
 let g:instant_markdown_port = 8888
-" let g:instant_markdown_theme = 'dark'
-
 
 let g:kitty_sync_fallback_theme_path = '~/.config/kitty/fallback-theme.conf'
 let g:kitty_sync_current_theme_path = '~/.config/kitty/current-theme.conf'

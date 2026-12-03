@@ -20,6 +20,10 @@
       "rev": "3be3cd82cd31acfcab9a41bad853d9c68d30478d",
       "src": "https://github.com/chriskempson/base16-vim"
     },
+    "cmp-nvim-lsp": {
+      "rev": "cbc7b02bb99fae35cb42f514762b89b5126651ef",
+      "src": "https://github.com/hrsh7th/cmp-nvim-lsp"
+    },
     "cmp-vim-r": {
       "rev": "2275e5c975dfa5ac9d84907211e22ca0b45a2810",
       "src": "https://github.com/jalvesaq/cmp-vim-r"
@@ -28,6 +32,10 @@
       "rev": "5e8e763264af1142f2310894206ccfb2456e99c3",
       "src": "https://github.com/jlanzarotta/colorSchemeExplorer"
     },
+    "dired.nvim": {
+      "rev": "7cf5ceb69a6bbea547f97397fa5310b1571eb03a",
+      "src": "https://github.com/X3eRo0/dired.nvim"
+    },
     "emmet-vim": {
       "rev": "92ef2f74f4093edc99db5e9e4cf7e40116a85bd6",
       "src": "https://github.com/mattn/emmet-vim"
@@ -35,6 +43,10 @@
     "gruber-darker-vim": {
       "rev": "5f2cd5a9375873ce66d1b87ef00bac2bdff29356",
       "src": "https://github.com/drsooch/gruber-darker-vim"
+    },
+    "gruvbox-material": {
+      "rev": "11d779b26a9ab2b3db8c22c6ac9fb6e8ed4fea79",
+      "src": "https://github.com/sainnhe/gruvbox-material"
     },
     "kanso.nvim": {
       "rev": "1afbbb449aa0254823dbe1932e3cbb51886ff9fe",
@@ -47,6 +59,22 @@
     "markdown-preview.nvim": {
       "rev": "a923f5fc5ba36a3b17e289dc35dc17f66d0548ee",
       "src": "https://github.com/iamcco/markdown-preview.nvim"
+    },
+    "nvim-cmp": {
+      "rev": "2ffe79f1f021def8dd1fcd81deb16f1bb0d989f3",
+      "src": "https://github.com/hrsh7th/nvim-cmp"
+    },
+    "obsidian.nvim": {
+      "rev": "e49af4dac4c654c6749c36856af38300780932f7",
+      "src": "https://github.com/obsidian-nvim/obsidian.nvim"
+    },
+    "typst.vim": {
+      "rev": "1d5436c0f55490893892441c0eca55e6cdf4916c",
+      "src": "https://github.com/kaarmu/typst.vim"
+    },
+    "venn.nvim": {
+      "rev": "b09c2f36ddf70b498281845109bedcf08a7e0de0",
+      "src": "https://github.com/jbyuki/venn.nvim"
     },
     "vim-dispatch": {
       "rev": "a2ff28abdb2d89725192db5b8562977d392a4d3f",
@@ -61,7 +89,7 @@
       "src": "https://github.com/prabirshrestha/vim-lsp"
     },
     "vim-lsp-settings": {
-      "rev": "b0c9bacfe98ff6bc4c5f6b0fffdc085d252387e0",
+      "rev": "c10b5a08be5e91379cc46550ef39ec963a81e9dc",
       "src": "https://github.com/mattn/vim-lsp-settings"
     },
     "vim-polyglot": {
@@ -78,12 +106,16 @@
     },
     "vim-zenmode": {
       "rev": "13f3c91ccb77853e3569fed5025b7a715225156c",
-      "src": "https://codeberg.org/turysaz/vim-zenmode.git"
+      "src": "https://codeberg.org/turysaz/vim-zenmode"
     },
     "vimtex": {
       "rev": "9f6a5bb0a9c9f1542fe88dc07511ce8401242e2a",
       "src": "https://github.com/lervag/vimtex",
       "version": "'v2.15'"
+    },
+    "zen-mode.nvim": {
+      "rev": "8564ce6d29ec7554eb9df578efa882d33b3c23a7",
+      "src": "https://github.com/folke/zen-mode.nvim"
     },
     "zenbones.nvim": {
       "rev": "8304d8df9b823ff11e103afa62f38c39f534abe6",
