@@ -5,3 +5,5 @@
     currname		= "!git config user.name | sed 's/@.*//'"
 [core]
 	editor = vim
+[url "git@gh-main:"]
+	insteadOf = https://github.com/
