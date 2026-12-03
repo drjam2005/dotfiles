@@ -204,7 +204,6 @@ kitty-fallback-theme() {
 }
 
 
-eval "$(tty-color-tool rc-bash)"
 export EDITOR="vim"
 
 alias t='tmux'
